@@ -1,0 +1,147 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: 'Quicksand', sans-serif;
+    background-color: #fdfdfd;
+    
+    background-image: 
+        linear-gradient(#dcdcdc 1px, transparent 1px),
+        linear-gradient(90deg, #dcdcdc 1px, transparent 1px);
+    background-size: 30px 30px;
+
+    padding: 20px;
+}
+
+h1, h2 {
+    font-family: 'VT323', monospace;
+    letter-spacing: 15px;
+    margin-bottom: 10px;
+    text-align: center;
+    
+}
+
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+
+.window {
+    background: #f8c8dc;
+    border: 2px solid #dcdcdc;
+    border-radius: 10px;
+    box-shadow: 6px 6px 0px #bcd4f6;
+    overflow: hidden;
+}
+
+
+.window-header {
+    background: #d6c1f0;
+    padding: 8px;
+    font-size: 14px;
+    display: flex;
+    justify-content: space-between;
+}
+
+
+.window-buttons span {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    margin-left: 5px;
+    border-radius: 50%;
+}
+
+.btn-close { background: #ff8a8a; }
+.btn-min { background: #f7e8a4; }
+.btn-max { background: #bcd4f6; }
+
+
+.window-content {
+    padding: 15px;
+    background: #fdfdfd;
+}
+
+
+button, a.button {
+    display: inline-block;
+    padding: 10px 15px;
+    background: #bcd4f6;
+    border: 2px solid #dcdcdc;
+    border-radius: 8px;
+    text-decoration: none;
+    color: #000;
+    box-shadow: 2px 2px 0px #aaa;
+    transition: 0.2s;
+    cursor: pointer;
+}
+
+button:hover, a.button:hover {
+    transform: translateY(-3px);
+    background: #d6c1f0;
+}
+input, textarea {
+    width: 100%;
+    padding: 8px;
+    border-radius: 8px;
+    border: 2px solid #dcdcdc;
+    background: #fff;
+    font-family: 'Quicksand', sans-serif;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+}
+
+th {
+    background: #d6c1f0;
+}
+
+th, td {
+    padding: 10px;
+    border: 1px solid #dcdcdc;
+    text-align: center;
+}
+table a {
+    color: #7a5cc2;
+    font-weight: bold;
+}
+a {
+    color: #000;
+    text-decoration: none;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+}
+
+.container .window {
+    width: 300px;
+    max-width: 85%;
+}
+
+
+.button {
+    width: 100%;
+    text-align: center;
+}
+
+
+.window-content {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand&family=VT323&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/estilo.css">
+    <title>Detalhe</title>
+</head>
+<body>
+
+<h1>📌 detalhes do requerimento</h1>
+
+<div class="window">
+    <div class="window-header">
+        informações
+        <div class="window-buttons">
+            <span class="btn-close"></span>
+            <span class="btn-min"></span>
+            <span class="btn-max"></span>
+        </div>
+    </div>
+
+    <div class="window-content">
+
+        <p><strong>Aluno:</strong> {{r.aluno.usuario.nome}}</p>
+        <p><strong>Tipo:</strong> {{r.tipoRequerimento.descricao}}</p>
+        <p><strong>Data:</strong> {{r.dataHoraAbertura}}</p>
+        <p><strong>Status:</strong> {{r.status}}</p>
+        <p><strong>Observação:</strong> {{r.observacao}}</p>
+
+        <br>
+        <a class="button" href="/alunos">⬅ voltar</a>
+
+    </div>
+</div>
+
+</body>
+</html>

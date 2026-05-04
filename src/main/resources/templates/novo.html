@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand&family=VT323&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/estilo.css">
+    <title>Novo</title>
+</head>
+<body>
+
+<h1>➕ novo requerimento</h1>
+
+<div class="window">
+    <div class="window-header">
+        formulário
+        <div class="window-buttons">
+            <span class="btn-close"></span>
+            <span class="btn-min"></span>
+            <span class="btn-max"></span>
+        </div>
+    </div>
+
+    <div class="window-content">
+
+        <form method="post" action="/novo-requerimento">
+            
+            <label>Matrícula:</label><br>
+            <input type="text" name="matricula"><br><br>
+
+            <label>Tipo (ID):</label><br>
+            <input type="number" name="tipoId"><br><br>
+
+            <label>Observação:</label><br>
+            <textarea name="observacao"></textarea><br><br>
+
+            <button type="submit">Enviar</button>
+        </form>
+
+        <br>
+        <a class="button" href="/">🏠 voltar</a>
+
+    </div>
+</div>
+
+</body>
+</html>
